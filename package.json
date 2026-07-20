@@ -7,7 +7,9 @@
     "dev": "vite",
     "start": "node server.mjs",
     "build": "vite build",
-    "check": "vite build"
+    "check": "vite build",
+    "deploy": "npm run build && wrangler deploy",
+    "preview": "npm run build && wrangler dev"
   },
   "dependencies": {
     "@pdf-lib/fontkit": "^1.1.1",
@@ -15,6 +17,8 @@
     "pdfjs-dist": "^5.4.149"
   },
   "devDependencies": {
-    "vite": "^7.0.0"
+    "@cloudflare/vite-plugin": "^1.45.1",
+    "vite": "^7.0.0",
+    "wrangler": "^4.112.0"
   }
 }
